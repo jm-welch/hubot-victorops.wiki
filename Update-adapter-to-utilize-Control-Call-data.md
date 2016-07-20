@@ -1,3 +1,6 @@
+## Issue
+[#11](/hubot-victorops/issues/11)
+
 ## Use cases
 
 Will document use cases soonish.
