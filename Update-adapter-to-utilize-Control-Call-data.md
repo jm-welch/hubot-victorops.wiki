@@ -226,5 +226,6 @@ jbot >> [Wed Jul 20 2016 20:02:49 GMT+0000 (UTC)] INFO Received CONF_CALL_STATE_
 * I didn't see the list of invitees when I initialized the CC. I'm guessing that it's not something I'll be able to see, since it doesn't show up in the timeline at all.
 * Likewise, since moving folks between sub-rooms in the CC doesn't generate anything on the timeline, I'm imagining we won't be able to get that data (though having a way to store and re-access what each sub-room is being used for would be a cool use case)
 * Joining from a 'known' number does list the user name in the participant block. This is good.
+    * Joining from an 'unknown' number looks exactly the same, it just doesn't show the name in the participant block.
 * When I joined from my cell (second join), the participants list only shows the phone that was changing, not the full list. This means that if we want to maintain a list of folks currently on a CC, we'll have to do it manually - just updating the object with the new JSON blob will overwrite existing users.
 
